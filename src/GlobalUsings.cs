@@ -1,0 +1,11 @@
+﻿global using System.Reflection;
+global using Microsoft.EntityFrameworkCore;
+global using VideoGameApp.Api.Abstractions;
+global using VideoGameApp.Api.Abstractions.Mediator;
+global using VideoGameApp.Api.Behaviors;
+global using VideoGameApp.Api.Data;
+global using VideoGameApp.Api.Entities;
+global using VideoGameApp.Api.Extensions;
+global using Carter;
+global using FluentValidation;
+global using Scalar.AspNetCore;
